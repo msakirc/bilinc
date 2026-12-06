@@ -1,0 +1,74 @@
+# Apple 1.2 (UGC) blocker: any logged-in user can report objectionable content.
+# A FRESH user is registered each run (REG_SUFFIX) so the (user, content) pair is
+# always new -> the report succeeds instead of hitting the 23505 already-reported
+# path, and the moderation trigger renders (it's hidden on the viewer's OWN
+# content). Reports a review authored by another user on the seeded business.
+# WRITES a content_reports row + a throwaway user — TEST Supabase only.
+appId: ${APP_ID}
+---
+- runFlow: _launch.yaml
+- scrollUntilVisible:
+    element:
+      text: "Zaten hesabın var mı? Giriş Yap"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn: "Zaten hesabın var mı? Giriş Yap"
+- tapOn:
+    id: "login-register"
+- tapOn:
+    id: "register-username"
+- inputText: "e2e_rpt_${REG_SUFFIX}"
+- tapOn:
+    id: "register-password"
+- inputText: "Test1234!"
+- tapOn:
+    id: "register-confirm-password"
+- inputText: "Test1234!"
+- hideKeyboard
+- tapOn:
+    id: "register-terms-checkbox"
+- tapOn:
+    id: "register-kvkk-checkbox"
+- scrollUntilVisible:
+    element:
+      id: "register-age-checkbox"
+    direction: DOWN
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 800
+- tapOn:
+    id: "register-age-checkbox"
+- scrollUntilVisible:
+    element:
+      id: "register-submit"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "register-submit"
+- tapOn: "OK|Tamam"
+- assertVisible: "Ana Sayfa"
+# Fresh user is authenticated -> open the seeded business (Test Kafe).
+- runFlow: _open-business.yaml
+# Open the per-item moderation menu on a review authored by someone else.
+# (Reviews always carry a known author -> the trigger renders; some facts are
+# author-less verified/ministry facts that show no trigger.)
+- scrollUntilVisible:
+    element:
+      id: "moderation-trigger-review-.*"
+    direction: DOWN
+    visibilityPercentage: 80
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "moderation-trigger-review-.*"
+- tapOn:
+    id: "moderation-report"
+# Pick a reason -> report is submitted.
+- tapOn:
+    id: "moderation-reason-spam"
+- extendedWaitUntil:
+    visible: ".*Şikayetiniz alındı.*"
+    timeout: 15000
+- tapOn: "OK|Tamam"

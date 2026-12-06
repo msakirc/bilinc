@@ -1,0 +1,58 @@
+# Owner-reply HAPPY path on a FACT (sibling of flow-39 which covers reviews).
+# Exercises the fact_responses path: submitFactResponse + the RLS
+# fact_responses_insert_owner / fact_responses_update_own (co-owner form).
+#
+# PREREQUISITE (test project only): db/_e2e_owner_reply_seed.sql applied so
+# e2e_trusted is a verified owner of "Test Kafe" (isOwner=true → owner-reply-fact-*
+# renders). Facts sit ABOVE the reviews on the detail screen, so we scroll UP to
+# reach the fact reply control after _open-business lands near the review actions.
+#
+# Re-runnable: eraseText before each inputText normalises first-run (empty) vs
+# re-run (pre-filled) composer state.
+appId: ${APP_ID}
+---
+- runFlow:
+    file: _login.yaml
+    env:
+      USERNAME: ${SEED_USER}
+      PASSWORD: ${SEED_PASS}
+- runFlow: _open-business.yaml
+
+# --- POST a reply on the first fact ---
+- scrollUntilVisible:
+    element:
+      id: "owner-reply-fact-.*"
+    direction: UP
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 1000
+- assertVisible:
+    id: "owner-reply-fact-.*"
+- tapOn:
+    id: "owner-reply-fact-.*"
+- tapOn:
+    id: "owner-reply-input-fact-.*"
+- eraseText: 2100
+- inputText: "E2E fact reply one"
+- hideKeyboard
+- tapOn:
+    id: "owner-reply-submit-fact-.*"
+- assertVisible: "E2E fact reply one"
+
+# --- EDIT the same fact reply ---
+- scrollUntilVisible:
+    element:
+      id: "owner-reply-fact-.*"
+    direction: UP
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "owner-reply-fact-.*"
+- tapOn:
+    id: "owner-reply-input-fact-.*"
+- eraseText: 2100
+- inputText: "E2E fact reply two"
+- hideKeyboard
+- tapOn:
+    id: "owner-reply-submit-fact-.*"
+- assertVisible: "E2E fact reply two"
+- assertNotVisible: "E2E fact reply one"

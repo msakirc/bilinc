@@ -1,0 +1,26 @@
+# Ownership-claim entry point: a logged-in user opens a business and reaches the
+# video-first claim form (the "business-claim-ownership" button only renders when
+# authenticated). Read-only/non-destructive: it asserts the claim form loaded
+# (VKN field) but never records video or submits a claim. Locks the nav path
+# business detail -> claim screen.
+appId: ${APP_ID}
+---
+- runFlow:
+    file: _login.yaml
+    env:
+      USERNAME: ${SEED_USER}
+      PASSWORD: ${SEED_PASS}
+- runFlow: _open-business.yaml
+- scrollUntilVisible:
+    element:
+      id: "business-claim-ownership"
+    direction: DOWN
+    visibilityPercentage: 80
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "business-claim-ownership"
+# Claim form rendered (intro + role picker + VKN input). Assert the VKN field.
+- extendedWaitUntil:
+    visible:
+      id: "claim-vkn"
+    timeout: 15000

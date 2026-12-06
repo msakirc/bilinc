@@ -1,0 +1,23 @@
+{
+  "footer": {
+    "rightsReserved": "All rights reserved.",
+    "exploreHeading": "Explore",
+    "companyHeading": "Bilinç",
+    "legalHeading": "Legal"
+  },
+  "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "subtitle": "An unexpected error occurred. Please try again.",
+    "retry": "Try again",
+    "home": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you're looking for may have moved or never existed.",
+    "home": "Back to home"
+  }
+}

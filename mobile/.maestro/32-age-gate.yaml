@@ -1,0 +1,44 @@
+# Bug-lock: registration is blocked until the 18+ age consent is given (commit
+# 34cd7a4). handleRegister order is terms -> KVKK -> AGE -> username network check,
+# so accepting terms+KVKK but leaving age unchecked deterministically trips the
+# age gate BEFORE any network call. NON-DESTRUCTIVE: returns before signUp, no
+# account is created.
+appId: ${APP_ID}
+---
+- runFlow: _launch.yaml
+- scrollUntilVisible:
+    element:
+      text: "Zaten hesabın var mı? Giriş Yap"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn: "Zaten hesabın var mı? Giriş Yap"
+- tapOn:
+    id: "login-register"
+- tapOn:
+    id: "register-username"
+- inputText: "e2eage"
+- tapOn:
+    id: "register-password"
+- inputText: "Test1234!"
+- tapOn:
+    id: "register-confirm-password"
+- inputText: "Test1234!"
+- hideKeyboard
+# Accept terms + KVKK but deliberately leave the age checkbox unchecked.
+- tapOn:
+    id: "register-terms-checkbox"
+- tapOn:
+    id: "register-kvkk-checkbox"
+- scrollUntilVisible:
+    element:
+      id: "register-submit"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "register-submit"
+# Age gate fires; no account created.
+- assertVisible: ".*18 yaşından büyük olduğunuzu onaylamanız gerekir.*"

@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Bilinç",
+    "slug": "bilinc",
+    "scheme": "bilinc",
+    "plugins": [
+      "expo-router",
+      "@sentry/react-native",
+      "expo-notifications"
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "6bc7bbad-202c-4437-8a3d-22e704e622d5"
+      },
+      "_legalUrlsComment": "Points at the LIVE web /yasal routes on bilinç.net (draft TASLAK text — lawyer review still pending before store submission, but URLs are reachable). Web source: web/src/lib/legal.ts (getLegalDoc). Punycode host = xn--bilin-2ra.net; swap to that if a store console rejects the IDN Unicode form.",
+      "privacyPolicyUrl": "https://bilinç.net/yasal/gizlilik",
+      "termsOfServiceUrl": "https://bilinç.net/yasal/kosullar"
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "net.bilinc.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Yakınınızdaki işletmeleri ve mekanları gösterebilmek için konumunuza erişmemiz gerekiyor.",
+        "NSPhotoLibraryUsageDescription": "Değerlendirmelerinize ve gerçek bildirimlerinize fotoğraf ekleyebilmeniz için fotoğraf galerinize erişmemiz gerekiyor.",
+        "NSCameraUsageDescription": "Değerlendirmelerinize ve gerçek bildirimlerinize fotoğraf çekip ekleyebilmeniz için kameranıza erişmemiz gerekiyor."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": false,
+      "package": "net.bilinc.app",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}

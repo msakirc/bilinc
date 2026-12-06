@@ -1,0 +1,217 @@
+{
+  "app": {
+    "name": "Bilinç",
+    "tagline": "Learn what they don't tell you."
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "activity": "My Activity",
+    "activityTab": "Activity",
+    "blockedUsers": "Blocked Users",
+    "profile": "Profile",
+    "businessPanel": "Business Panel",
+    "adminPanel": "Admin Panel",
+    "login": "Log In",
+    "register": "Sign Up",
+    "reportFact": "Report a Fact",
+    "menu": "Menu",
+    "accountMenu": "Account menu",
+    "discover": "Discover",
+    "categories": "Categories",
+    "facts": "Facts",
+    "allCategories": "All categories",
+    "searchPlaceholder": "Search businesses, products or brands",
+    "more": "More",
+    "logout": "Log Out",
+    "about": "About",
+    "privacy": "Privacy",
+    "terms": "Terms of Use",
+    "dataSources": "Data Sources",
+    "noticeTakedown": "Content Removal",
+    "contact": "Contact",
+    "backToSite": "Back to Site",
+    "back": "Back"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "retry": "Try Again",
+    "seeAll": "See All",
+    "viewMore": "View More",
+    "confirm": "Confirm",
+    "ok": "OK",
+    "close": "Close",
+    "continue": "Continue",
+    "enable": "Enable",
+    "search": "Search",
+    "clear": "Clear"
+  },
+  "vote": {
+    "helpful": "Helpful",
+    "notHelpful": "Not helpful"
+  },
+  "labels": {
+    "username": "Username",
+    "displayName": "Display Name",
+    "password": "Password",
+    "reputation": "Reputation",
+    "credibility": "Credibility",
+    "active": "Active",
+    "joinDate": "Join Date",
+    "type": "Type"
+  },
+  "entityType": {
+    "business": "Business",
+    "product": "Product",
+    "brand": "Brand"
+  },
+  "tier": {
+    "holding": "Holding",
+    "company": "Company",
+    "brand": "Brand",
+    "product": "Product",
+    "business": "Business",
+    "work": "Work"
+  },
+  "ownership": {
+    "thisPage": "This page",
+    "ladder": "Ownership chain"
+  },
+  "verification": {
+    "pending": "Pending",
+    "verified": "Verified",
+    "disputed": "Disputed",
+    "needs_review": "Needs Review",
+    "retracted": "Retracted"
+  },
+  "credibility": {
+    "novice": "Novice",
+    "contributor": "Contributor",
+    "trusted": "Trusted",
+    "expert": "Expert"
+  },
+  "photoSource": {
+    "user": "User",
+    "owner": "Owner",
+    "panoramax": "Panoramax",
+    "off": "Open Food Facts",
+    "commons": "Wikimedia Commons",
+    "wikidata": "Wikidata",
+    "mapillary": "Mapillary",
+    "kartaview": "KartaView",
+    "google": "Google",
+    "api": "Catalog"
+  },
+  "factSource": {
+    "label": "Source",
+    "official": "Official source",
+    "tarim": "Republic of Türkiye Ministry of Agriculture and Forestry",
+    "gubis": "Republic of Türkiye Ministry of Trade",
+    "titck": "Republic of Türkiye Ministry of Health – TİTCK",
+    "eu": "EU Safety Gate (RAPEX)",
+    "other": "Official source",
+    "demo": "Fictional record (demo)"
+  },
+  "factCategory": {
+    "safety": "Safety",
+    "health": "Health",
+    "quality": "Quality",
+    "legal": "Legal",
+    "environmental": "Environmental",
+    "abuse": "Abuse",
+    "labor": "Labor Rights",
+    "other": "Other"
+  },
+  "userType": {
+    "consumer": "Consumer",
+    "business_owner": "Business Owner",
+    "admin": "Admin"
+  },
+  "categoryBucket": {
+    "food": "Food & Drink",
+    "lodging": "Lodging",
+    "health": "Health",
+    "education": "Education",
+    "worship": "Worship",
+    "culture": "Arts & Culture",
+    "finance": "Finance",
+    "fuel": "Transit & Fuel",
+    "shop": "Shopping",
+    "realestate": "Real Estate",
+    "civic": "Government",
+    "nature": "Parks & Nature"
+  },
+  "date": {
+    "justNow": "just now",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "minutesAgo_one": "{{count}} minute ago",
+    "minutesAgo_other": "{{count}} minutes ago",
+    "hoursAgo_one": "{{count}} hour ago",
+    "hoursAgo_other": "{{count}} hours ago",
+    "daysAgo_one": "{{count}} day ago",
+    "daysAgo_other": "{{count}} days ago",
+    "weeksAgo_one": "{{count}} week ago",
+    "weeksAgo_other": "{{count}} weeks ago"
+  },
+  "empty": {
+    "noResults": "No results found",
+    "noActivity": "No activity yet",
+    "noBusinesses": "No businesses found yet",
+    "notReviewed": "Not yet reviewed"
+  },
+  "status": {
+    "loading": "Loading...",
+    "checking": "Checking..."
+  },
+  "notFound": {
+    "headerTitle": "Not Found",
+    "title": "Page not found",
+    "back": "Back to home"
+  },
+  "language": {
+    "label": "Language",
+    "turkish": "Turkish",
+    "english": "English"
+  },
+  "moderation": {
+    "menuTitle": "Content options",
+    "report": "Report",
+    "block": "Block user",
+    "reportTitle": "Report content",
+    "reportSubtitle": "Choose a reason",
+    "detailPlaceholder": "Optional: add details",
+    "reasons": {
+      "spam": "Spam or advertising",
+      "offensive": "Offensive or hate speech",
+      "false_info": "False or misleading information",
+      "harassment": "Harassment or bullying",
+      "other": "Other"
+    },
+    "reportedTitle": "Thank you",
+    "reportedMessage": "Your report has been received and will be reviewed.",
+    "alreadyReported": "You have already reported this content.",
+    "reportErrorTitle": "Error",
+    "reportErrorMessage": "Could not send the report. Please try again.",
+    "blockConfirmTitle": "Block user",
+    "blockConfirmMessage": "You will no longer see content from {{name}}.",
+    "blockConfirmYes": "Block",
+    "blockedTitle": "User blocked",
+    "blockedMessage": "This user's content will no longer be shown.",
+    "blockErrorTitle": "Error",
+    "blockErrorMessage": "Could not block the user. Please try again.",
+    "manageTitle": "Blocked users",
+    "manageSubtitle": "You won't see content from users you've blocked.",
+    "manageEmpty": "You haven't blocked anyone yet.",
+    "unknownUser": "Unknown user",
+    "unblock": "Unblock",
+    "unblockError": "Could not unblock. Please try again."
+  },
+  "demo": {
+    "banner": "Demo version: every business, brand, product, person and record shown here is fictional. Sign-up and posting are disabled."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "cta": {
+    "missing": "Aradığınızı bulamadınız mı?",
+    "action": "Eksik bir kayıt öner"
+  },
+  "title": "Kayıt öner",
+  "subtitle": "Eksik olan bir işletme, ürün veya markayı bize bildirin. Ekibimiz her öneriyi yayınlanmadan önce inceler.",
+  "form": {
+    "name": "Ad",
+    "namePlaceholder": "örn. Acme Fırını",
+    "type": "Tür",
+    "city": "Şehir",
+    "cityPlaceholder": "Şehir seçin",
+    "category": "Kategori",
+    "categoryOptional": "Kategori (isteğe bağlı)",
+    "categoryPlaceholder": "örn. Fırın, Kafe, Nalbur",
+    "note": "Detaylar",
+    "noteOptional": "Detaylar (isteğe bağlı)",
+    "notePlaceholder": "Adres, web sitesi veya bulmamıza yardımcı olacak bilgiler",
+    "submit": "Öneriyi gönder",
+    "submitting": "Gönderiliyor..."
+  },
+  "type": {
+    "business": "İşletme",
+    "product": "Ürün",
+    "brand": "Marka"
+  },
+  "validation": {
+    "nameRequired": "Lütfen bir ad girin",
+    "nameTooShort": "Ad çok kısa",
+    "cityRequired": "İşletme için lütfen bir şehir seçin"
+  },
+  "success": {
+    "title": "Öneriniz için teşekkürler",
+    "body": "Aldık. Ekibimiz inceleyip uygun bulursa ekleyecek.",
+    "done": "Tamam"
+  },
+  "error": {
+    "title": "Gönderilemedi",
+    "body": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "authRequired": "Kayıt önermek için lütfen giriş yapın.",
+    "duplicate": "Bunu zaten önermişsiniz. İnceleme bekliyor.",
+    "tooMany": "İnceleme bekleyen çok fazla öneriniz var. Lütfen incelenmelerini bekleyin."
+  },
+  "admin": {
+    "title": "Önerilen kayıtlar",
+    "subtitle": "Kullanıcıların önerdiği, incelenmeyi bekleyen işletme, ürün ve markalar.",
+    "empty": "Bekleyen öneri yok.",
+    "tabs": {
+      "pending": "Bekleyen",
+      "approved": "Onaylanan",
+      "rejected": "Reddedilen",
+      "all": "Tümü"
+    },
+    "col": {
+      "name": "Ad",
+      "type": "Tür",
+      "city": "Şehir",
+      "category": "Kategori",
+      "note": "Detaylar",
+      "by": "Öneren",
+      "when": "Tarih"
+    },
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "status": {
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi"
+    },
+    "reasonPlaceholder": "Gerekçe (isteğe bağlı)",
+    "confirmReject": "Bu öneri reddedilsin mi?",
+    "approveError": "Bu öneri onaylanamadı.",
+    "rejectError": "Bu öneri reddedilemedi."
+  }
+}

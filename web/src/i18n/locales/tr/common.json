@@ -1,0 +1,217 @@
+{
+  "app": {
+    "name": "Bilinç",
+    "tagline": "Sana söylenmeyeni öğren."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "search": "Ara",
+    "activity": "Aktivitelerim",
+    "activityTab": "Aktivite",
+    "blockedUsers": "Engellenen Kullanıcılar",
+    "profile": "Profil",
+    "businessPanel": "İşletme Paneli",
+    "adminPanel": "Yönetim Paneli",
+    "login": "Giriş",
+    "register": "Kayıt Ol",
+    "reportFact": "Gerçek Bildir",
+    "menu": "Menü",
+    "accountMenu": "Hesap menüsü",
+    "discover": "Keşfet",
+    "categories": "Kategoriler",
+    "facts": "Gerçekler",
+    "allCategories": "Tüm kategoriler",
+    "searchPlaceholder": "İşletme, ürün veya marka ara",
+    "more": "Daha fazla",
+    "logout": "Çıkış Yap",
+    "about": "Hakkımızda",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım Şartları",
+    "dataSources": "Veri Kaynakları",
+    "noticeTakedown": "İçerik Kaldırma",
+    "contact": "İletişim",
+    "backToSite": "Siteye Dön",
+    "back": "Geri"
+  },
+  "actions": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "submit": "Gönder",
+    "retry": "Tekrar Dene",
+    "seeAll": "Tümünü Gör",
+    "viewMore": "Daha Fazla Gör",
+    "confirm": "Onayla",
+    "ok": "Tamam",
+    "close": "Kapat",
+    "continue": "Devam Et",
+    "enable": "Etkinleştir",
+    "search": "Ara",
+    "clear": "Temizle"
+  },
+  "vote": {
+    "helpful": "Faydalı",
+    "notHelpful": "Faydalı değil"
+  },
+  "labels": {
+    "username": "Kullanıcı Adı",
+    "displayName": "Görünen Ad",
+    "password": "Şifre",
+    "reputation": "İtibar",
+    "credibility": "Güvenilirlik",
+    "active": "Aktif",
+    "joinDate": "Kayıt Tarihi",
+    "type": "Tür"
+  },
+  "entityType": {
+    "business": "İşletme",
+    "product": "Ürün",
+    "brand": "Marka"
+  },
+  "tier": {
+    "holding": "Holding",
+    "company": "Şirket",
+    "brand": "Marka",
+    "product": "Ürün",
+    "business": "İşletme",
+    "work": "Eser"
+  },
+  "ownership": {
+    "thisPage": "Bu sayfa",
+    "ladder": "Sahiplik zinciri"
+  },
+  "verification": {
+    "pending": "Beklemede",
+    "verified": "Doğrulanmış",
+    "disputed": "Tartışmalı",
+    "needs_review": "İnceleme Gerekli",
+    "retracted": "Geri Çekilmiş"
+  },
+  "credibility": {
+    "novice": "Acemi",
+    "contributor": "Katkı Sağlayan",
+    "trusted": "Güvenilir",
+    "expert": "Uzman"
+  },
+  "photoSource": {
+    "user": "Kullanıcı",
+    "owner": "İşletme sahibi",
+    "panoramax": "Panoramax",
+    "off": "Open Food Facts",
+    "commons": "Wikimedia Commons",
+    "wikidata": "Wikidata",
+    "mapillary": "Mapillary",
+    "kartaview": "KartaView",
+    "google": "Google",
+    "api": "Katalog"
+  },
+  "factSource": {
+    "label": "Kaynak",
+    "official": "Resmî kaynak",
+    "tarim": "T.C. Tarım ve Orman Bakanlığı",
+    "gubis": "T.C. Ticaret Bakanlığı",
+    "titck": "T.C. Sağlık Bakanlığı – TİTCK",
+    "eu": "AB Safety Gate (RAPEX)",
+    "other": "Resmî kaynak",
+    "demo": "Kurgusal kayıt (demo)"
+  },
+  "factCategory": {
+    "safety": "Güvenlik",
+    "health": "Sağlık",
+    "quality": "Kalite",
+    "legal": "Hukuki",
+    "environmental": "Çevre",
+    "abuse": "İstismar",
+    "labor": "Çalışma Hakları",
+    "other": "Diğer"
+  },
+  "userType": {
+    "consumer": "Tüketici",
+    "business_owner": "İşletme Sahibi",
+    "admin": "Yönetici"
+  },
+  "categoryBucket": {
+    "food": "Yeme-İçme",
+    "lodging": "Konaklama",
+    "health": "Sağlık",
+    "education": "Eğitim",
+    "worship": "İbadet",
+    "culture": "Kültür-Sanat",
+    "finance": "Finans",
+    "fuel": "Ulaşım-Akaryakıt",
+    "shop": "Alışveriş",
+    "realestate": "Emlak",
+    "civic": "Resmî Kurum",
+    "nature": "Doğa-Park"
+  },
+  "date": {
+    "justNow": "az önce",
+    "today": "Bugün",
+    "yesterday": "Dün",
+    "minutesAgo_one": "{{count}} dakika önce",
+    "minutesAgo_other": "{{count}} dakika önce",
+    "hoursAgo_one": "{{count}} saat önce",
+    "hoursAgo_other": "{{count}} saat önce",
+    "daysAgo_one": "{{count}} gün önce",
+    "daysAgo_other": "{{count}} gün önce",
+    "weeksAgo_one": "{{count}} hafta önce",
+    "weeksAgo_other": "{{count}} hafta önce"
+  },
+  "empty": {
+    "noResults": "Sonuç bulunamadı",
+    "noActivity": "Henüz aktivite yok",
+    "noBusinesses": "Henüz işletme bulunamadı",
+    "notReviewed": "Henüz değerlendirilmemiş"
+  },
+  "status": {
+    "loading": "Yükleniyor...",
+    "checking": "Kontrol ediliyor..."
+  },
+  "notFound": {
+    "headerTitle": "Bulunamadı",
+    "title": "Sayfa bulunamadı",
+    "back": "Ana sayfaya dön"
+  },
+  "language": {
+    "label": "Dil",
+    "turkish": "Türkçe",
+    "english": "İngilizce"
+  },
+  "moderation": {
+    "menuTitle": "İçerik seçenekleri",
+    "report": "Şikayet et",
+    "block": "Kullanıcıyı engelle",
+    "reportTitle": "İçeriği şikayet et",
+    "reportSubtitle": "Bir sebep seçin",
+    "detailPlaceholder": "İsteğe bağlı: ayrıntı ekleyin",
+    "reasons": {
+      "spam": "Spam veya reklam",
+      "offensive": "Saldırgan veya nefret söylemi",
+      "false_info": "Yanlış veya yanıltıcı bilgi",
+      "harassment": "Taciz veya zorbalık",
+      "other": "Diğer"
+    },
+    "reportedTitle": "Teşekkürler",
+    "reportedMessage": "Şikayetiniz alındı ve incelenecek.",
+    "alreadyReported": "Bu içeriği zaten şikayet ettiniz.",
+    "reportErrorTitle": "Hata",
+    "reportErrorMessage": "Şikayet gönderilemedi. Lütfen tekrar deneyin.",
+    "blockConfirmTitle": "Kullanıcıyı engelle",
+    "blockConfirmMessage": "{{name}} adlı kullanıcının içeriklerini artık görmeyeceksiniz.",
+    "blockConfirmYes": "Engelle",
+    "blockedTitle": "Kullanıcı engellendi",
+    "blockedMessage": "Bu kullanıcının içerikleri artık gösterilmeyecek.",
+    "blockErrorTitle": "Hata",
+    "blockErrorMessage": "Kullanıcı engellenemedi. Lütfen tekrar deneyin.",
+    "manageTitle": "Engellenen kullanıcılar",
+    "manageSubtitle": "Engellediğiniz kullanıcıların içeriklerini görmezsiniz.",
+    "manageEmpty": "Henüz kimseyi engellemediniz.",
+    "unknownUser": "Bilinmeyen kullanıcı",
+    "unblock": "Engeli kaldır",
+    "unblockError": "Engel kaldırılamadı. Lütfen tekrar deneyin."
+  },
+  "demo": {
+    "banner": "Demo sürümü: gösterilen tüm işletme, marka, ürün, kişi ve kayıtlar kurgusaldır. Hesap açma ve içerik ekleme kapalıdır."
+  }
+}

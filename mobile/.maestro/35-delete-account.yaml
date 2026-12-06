@@ -1,0 +1,77 @@
+# Store + KVKK blocker (Apple 5.1.1(v) / Play): self-service account deletion.
+# A FRESH user is registered each run (REG_SUFFIX) and then deletes itself, so the
+# flow is fully re-runnable and never touches a real/seed account. Exercises
+# DatabaseService.deleteAccount() (SECURITY DEFINER RPC, target = auth.uid()).
+# DESTRUCTIVE but only to the throwaway user — TEST Supabase only.
+appId: ${APP_ID}
+---
+- runFlow: _launch.yaml
+- scrollUntilVisible:
+    element:
+      text: "Zaten hesabın var mı? Giriş Yap"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn: "Zaten hesabın var mı? Giriş Yap"
+- tapOn:
+    id: "login-register"
+- tapOn:
+    id: "register-username"
+- inputText: "e2e_del_${REG_SUFFIX}"
+- tapOn:
+    id: "register-password"
+- inputText: "Test1234!"
+- tapOn:
+    id: "register-confirm-password"
+- inputText: "Test1234!"
+- hideKeyboard
+- tapOn:
+    id: "register-terms-checkbox"
+- tapOn:
+    id: "register-kvkk-checkbox"
+- scrollUntilVisible:
+    element:
+      id: "register-age-checkbox"
+    direction: DOWN
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 800
+- tapOn:
+    id: "register-age-checkbox"
+- scrollUntilVisible:
+    element:
+      id: "register-submit"
+    direction: DOWN
+    visibilityPercentage: 20
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "register-submit"
+- tapOn: "OK|Tamam"
+- assertVisible: "Ana Sayfa"
+# Profile -> Account settings -> Danger zone.
+- tapOn: "Profil"
+- scrollUntilVisible:
+    element:
+      text: "Hesap Ayarları"
+    direction: DOWN
+    visibilityPercentage: 40
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn: "Hesap Ayarları"
+- assertVisible: "Hesap Bilgileri"
+- scrollUntilVisible:
+    element:
+      text: "Hesabımı Sil"
+    direction: DOWN
+    visibilityPercentage: 60
+    centerElement: true
+    waitToSettleTimeoutMs: 1000
+- tapOn: "Hesabımı Sil"
+# Confirm dialog -> confirm permanent deletion.
+- assertVisible: ".*kalıcı olarak silmek istediğinizden emin misiniz.*"
+- tapOn: "Evet, Sil"
+- extendedWaitUntil:
+    visible: ".*Hesap Silindi.*"
+    timeout: 20000
+- tapOn: "OK|Tamam"
