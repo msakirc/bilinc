@@ -1,0 +1,75 @@
+{
+  "cta": {
+    "missing": "Can't find what you're looking for?",
+    "action": "Suggest a missing listing"
+  },
+  "title": "Suggest a listing",
+  "subtitle": "Tell us about a business, product or brand we're missing. Our team reviews every suggestion before it goes live.",
+  "form": {
+    "name": "Name",
+    "namePlaceholder": "e.g. Acme Bakery",
+    "type": "Type",
+    "city": "City",
+    "cityPlaceholder": "Select a city",
+    "category": "Category",
+    "categoryOptional": "Category (optional)",
+    "categoryPlaceholder": "e.g. Bakery, Café, Hardware",
+    "note": "Details",
+    "noteOptional": "Details (optional)",
+    "notePlaceholder": "Address, website, or anything that helps us find it",
+    "submit": "Send suggestion",
+    "submitting": "Sending..."
+  },
+  "type": {
+    "business": "Business",
+    "product": "Product",
+    "brand": "Brand"
+  },
+  "validation": {
+    "nameRequired": "Please enter a name",
+    "nameTooShort": "Name is too short",
+    "cityRequired": "Please select a city for a business"
+  },
+  "success": {
+    "title": "Thanks for the suggestion",
+    "body": "We received it. Our team will review and add it if it checks out.",
+    "done": "Done"
+  },
+  "error": {
+    "title": "Couldn't send",
+    "body": "Something went wrong. Please try again.",
+    "authRequired": "Please sign in to suggest a listing.",
+    "duplicate": "You've already suggested this. It's waiting for review.",
+    "tooMany": "You have too many suggestions awaiting review. Please wait for them to be reviewed."
+  },
+  "admin": {
+    "title": "Suggested listings",
+    "subtitle": "User-submitted businesses, products and brands awaiting review.",
+    "empty": "No pending suggestions.",
+    "tabs": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "all": "All"
+    },
+    "col": {
+      "name": "Name",
+      "type": "Type",
+      "city": "City",
+      "category": "Category",
+      "note": "Details",
+      "by": "Submitted by",
+      "when": "When"
+    },
+    "approve": "Approve",
+    "reject": "Reject",
+    "status": {
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "reasonPlaceholder": "Reason (optional)",
+    "confirmReject": "Reject this suggestion?",
+    "approveError": "Could not approve this suggestion.",
+    "rejectError": "Could not reject this suggestion."
+  }
+}

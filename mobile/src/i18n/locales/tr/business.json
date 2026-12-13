@@ -1,0 +1,80 @@
+{
+  "claimedBadge": "Onaylı",
+  "rate": "Puanla",
+  "reviewCount": "{{count}} değerlendirme",
+  "score": "{{count}} puan",
+  "osmAttribution": "Konum verisi: © OpenStreetMap katkıda bulunanlar, Overture Maps",
+  "ownerResponse": "İŞLETME YANITI",
+  "ownerReply": {
+    "reply": "İşletme adına yanıtla",
+    "edit": "Yanıtını düzenle",
+    "placeholder": "İşletme adına bir yanıt yazın…",
+    "submit": "Yanıtı gönder",
+    "saving": "Gönderiliyor…",
+    "errorTitle": "Yanıt gönderilemedi",
+    "error": "Yanıtınız kaydedilemedi. Lütfen tekrar deneyin."
+  },
+  "tagsis": {
+    "title": "Tağşiş Uyarısı",
+    "official": "RESMİ",
+    "defaultStatement": "Bu işletme/ürün ile ilgili resmi tağşiş kaydı bulunmaktadır.",
+    "source": "Kaynak: T.C. Tarım ve Orman Bakanlığı"
+  },
+  "sections": {
+    "facts": "Bilgiler",
+    "reviews": "Değerlendirmeler",
+    "ratingDistribution": "Puan Dağılımı",
+    "factsCount": "Bilgiler",
+    "reviewsCount": "Değerlendirmeler"
+  },
+  "actions": {
+    "writeReview": "Değerlendirme Yaz",
+    "reportFact": "Bilgi Ekle",
+    "seeAllReviews": "Tüm Değerlendirmeleri Gör",
+    "addFact": "Bilgi Ekle",
+    "addPhoto": "Fotoğraf Ekle",
+    "claimOwnership": "Bu işletmenin sahibi misiniz? Sahiplenin"
+  },
+  "contributePhoto": {
+    "screenTitle": "Fotoğraf Ekle",
+    "pickLabel": "Fotoğraflar ({{count}}/{{max}})",
+    "fromLibrary": "Galeri",
+    "takePhoto": "Kamera",
+    "notice": "Fotoğraflar herkese açık gösterilmeden önce incelenir. Konum bilgisi (GPS) yüklemeden önce otomatik olarak kaldırılır.",
+    "submit": "Fotoğrafları gönder",
+    "submitting": "Yükleniyor…",
+    "permission": {
+      "title": "İzin gerekli",
+      "library": "Fotoğraf eklemek için galeri erişimine izin verin.",
+      "camera": "Fotoğraf çekmek için kamera erişimine izin verin."
+    },
+    "success": {
+      "title": "Teşekkürler!",
+      "message": "Fotoğraflarınız gönderildi ve inceleme sonrası yayınlanacak.",
+      "ok": "Tamam"
+    },
+    "error": {
+      "title": "Yükleme başarısız",
+      "message": "Fotoğraflarınız yüklenemedi. Lütfen tekrar deneyin."
+    },
+    "guest": {
+      "title": "Fotoğraf eklemek için giriş yapın",
+      "subtitle": "Vitrin fotoğrafı eklemek için bir hesabınız olmalı.",
+      "back": "Geri dön"
+    }
+  },
+  "readMore": "devamını oku",
+  "helpfulCount": "{{count}} kişi faydalı buldu",
+  "notFound": "İşletme bulunamadı",
+  "empty": {
+    "noFacts": "Henüz bilgi eklenmemiş",
+    "noFactsSubtitle": "İlk bilgiyi siz ekleyin",
+    "noReviews": "Henüz değerlendirme yazılmamış",
+    "noReviewsSubtitle": "İlk değerlendirmeyi siz yazın"
+  },
+  "company": {
+    "subsidiaries": "Bağlı Kuruluşlar",
+    "parentChain": "Üst Şirket",
+    "subsidiary": "Kuruluş"
+  }
+}

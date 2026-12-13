@@ -1,0 +1,53 @@
+{
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://<test-project-ref>.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "<supabase-publishable-key>",
+        "EXPO_PUBLIC_AWS_REGION": "eu-central-1",
+        "EXPO_PUBLIC_COGNITO_IDENTITY_POOL_ID": "eu-central-1:00000000-0000-0000-0000-000000000000",
+        "EXPO_PUBLIC_DYNAMODB_TABLE": "bilinc-catalog-v2",
+        "EXPO_PUBLIC_SEARCH_URL": "https://<search-proxy-id>.lambda-url.eu-central-1.on.aws/"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "ios": {},
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://<prod-project-ref>.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "<supabase-publishable-key>",
+        "EXPO_PUBLIC_AWS_REGION": "eu-central-1",
+        "EXPO_PUBLIC_COGNITO_IDENTITY_POOL_ID": "eu-central-1:00000000-0000-0000-0000-000000000000",
+        "EXPO_PUBLIC_DYNAMODB_TABLE": "bilinc-catalog-v2",
+        "EXPO_PUBLIC_SEARCH_URL": "https://<search-proxy-id>.lambda-url.eu-central-1.on.aws/"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

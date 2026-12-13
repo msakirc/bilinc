@@ -1,0 +1,15 @@
+# Legal documents are reachable and render (App Store / Play require an in-app
+# Terms & Privacy view). Deep-links to the Terms doc via the bilinc:// scheme.
+# _launch first so expo-router is mounted before the intent (a cold-start openLink
+# is dropped by the AuthGate redirect). Read-only.
+appId: ${APP_ID}
+---
+- runFlow: _launch.yaml
+- openLink: "bilinc://legal/kosullar"
+# Header is its own Text node -> exact match. (Maestro text selectors full-match a
+# node's text, so the single giant body node can't be asserted without a .* regex.)
+- extendedWaitUntil:
+    visible: "Kullanım Koşulları"
+    timeout: 15000
+# Prove the body rendered too (regex = substring match against the body node).
+- assertVisible: ".*Taraflar ve Tanımlar.*"

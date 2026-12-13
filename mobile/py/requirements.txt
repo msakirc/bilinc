@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+boto3
+supabase
+python-dotenv
+pytest
+Pillow
+pandas
+pyarrow
+duckdb

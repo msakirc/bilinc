@@ -1,0 +1,63 @@
+# Owner-reply HAPPY path: a VERIFIED OWNER posts, then edits, a business reply
+# on a review. The reply control (OwnerReply) only renders when isOwner=true,
+# which needs a verified listing_claims row for the test user.
+#
+# PREREQUISITE (one-time, test project only):
+#   apply db/_e2e_owner_reply_seed.sql  -> seeds e2e_trusted as verified owner
+#   of "Test Kafe". Without it isOwner=false and every owner-reply-* id below is
+#   absent (that's the flow-38 negative guard). See handoff
+#   docs/handoff/2026-06-27-owner-reply-followups-handoff.md (item 3).
+#
+# Re-runnable: on a fresh listing the first review has no reply (button = "reply",
+# empty composer); on a re-run it already has one (button = "edit", pre-filled) —
+# eraseText before each inputText normalises both cases to the same end state.
+appId: ${APP_ID}
+---
+- runFlow:
+    file: _login.yaml
+    env:
+      USERNAME: ${SEED_USER}
+      PASSWORD: ${SEED_PASS}
+- runFlow: _open-business.yaml
+
+# --- POST a reply on the first review ---
+- scrollUntilVisible:
+    element:
+      id: "owner-reply-review-.*"
+    direction: DOWN
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 1000
+- assertVisible:
+    id: "owner-reply-review-.*"        # owner sees the reply affordance (inverse of flow-38)
+- tapOn:
+    id: "owner-reply-review-.*"
+- tapOn:
+    id: "owner-reply-input-review-.*"
+- eraseText: 2100                       # clear any pre-filled prior reply (>= maxLength 2000)
+- inputText: "E2E owner reply one"
+- hideKeyboard
+- tapOn:
+    id: "owner-reply-submit-review-.*"
+# composer closes + optimistic patch renders the reply; a failed RLS insert would
+# instead surface an error alert and keep the composer open, so this also proves
+# the server-side write (review_responses_insert_owner) succeeded.
+- assertVisible: "E2E owner reply one"
+
+# --- EDIT the same reply (button is now the edit affordance, same testID) ---
+- scrollUntilVisible:
+    element:
+      id: "owner-reply-review-.*"
+    direction: DOWN
+    visibilityPercentage: 60
+    waitToSettleTimeoutMs: 1000
+- tapOn:
+    id: "owner-reply-review-.*"
+- tapOn:
+    id: "owner-reply-input-review-.*"
+- eraseText: 2100
+- inputText: "E2E owner reply two"
+- hideKeyboard
+- tapOn:
+    id: "owner-reply-submit-review-.*"
+- assertVisible: "E2E owner reply two"
+- assertNotVisible: "E2E owner reply one"

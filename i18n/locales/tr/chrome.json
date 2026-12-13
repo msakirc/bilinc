@@ -1,0 +1,23 @@
+{
+  "footer": {
+    "rightsReserved": "Tüm hakları saklıdır.",
+    "exploreHeading": "Keşfet",
+    "companyHeading": "Bilinç",
+    "legalHeading": "Yasal"
+  },
+  "theme": {
+    "light": "Açık tema",
+    "dark": "Koyu tema"
+  },
+  "error": {
+    "title": "Bir şeyler ters gitti",
+    "subtitle": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.",
+    "retry": "Tekrar dene",
+    "home": "Ana sayfaya dön"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "subtitle": "Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir.",
+    "home": "Ana sayfaya dön"
+  }
+}

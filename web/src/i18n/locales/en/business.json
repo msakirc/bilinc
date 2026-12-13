@@ -1,0 +1,80 @@
+{
+  "claimedBadge": "Verified",
+  "rate": "Rate",
+  "reviewCount": "{{count}} reviews",
+  "score": "{{count}} points",
+  "osmAttribution": "Location data: © OpenStreetMap contributors, Overture Maps",
+  "ownerResponse": "BUSINESS RESPONSE",
+  "ownerReply": {
+    "reply": "Reply as the business",
+    "edit": "Edit your response",
+    "placeholder": "Write a response on behalf of the business…",
+    "submit": "Post response",
+    "saving": "Posting…",
+    "errorTitle": "Couldn't post response",
+    "error": "Your response could not be saved. Please try again."
+  },
+  "tagsis": {
+    "title": "Adulteration Warning",
+    "official": "OFFICIAL",
+    "defaultStatement": "There is an official adulteration record related to this business/product.",
+    "source": "Source: Republic of Türkiye Ministry of Agriculture and Forestry"
+  },
+  "sections": {
+    "facts": "Facts",
+    "reviews": "Reviews",
+    "ratingDistribution": "Rating Distribution",
+    "factsCount": "Facts",
+    "reviewsCount": "Reviews"
+  },
+  "actions": {
+    "writeReview": "Write a Review",
+    "reportFact": "Report a Fact",
+    "seeAllReviews": "See All Reviews",
+    "addFact": "Add Fact",
+    "addPhoto": "Add a Photo",
+    "claimOwnership": "Do you own this business? Claim it"
+  },
+  "contributePhoto": {
+    "screenTitle": "Add a Photo",
+    "pickLabel": "Photos ({{count}}/{{max}})",
+    "fromLibrary": "Library",
+    "takePhoto": "Camera",
+    "notice": "Photos are reviewed before they appear publicly. Location data (GPS) is removed automatically before upload.",
+    "submit": "Submit photos",
+    "submitting": "Uploading…",
+    "permission": {
+      "title": "Permission needed",
+      "library": "Grant photo library access to add a photo.",
+      "camera": "Grant camera access to take a photo."
+    },
+    "success": {
+      "title": "Thanks!",
+      "message": "Your photos were submitted and will appear after review.",
+      "ok": "Done"
+    },
+    "error": {
+      "title": "Upload failed",
+      "message": "Your photos couldn't be uploaded. Please try again."
+    },
+    "guest": {
+      "title": "Sign in to add a photo",
+      "subtitle": "You need an account to contribute storefront photos.",
+      "back": "Go back"
+    }
+  },
+  "readMore": "read more",
+  "helpfulCount": "{{count}} people found this helpful",
+  "notFound": "Business not found",
+  "empty": {
+    "noFacts": "No facts added yet",
+    "noFactsSubtitle": "Be the first to add a fact",
+    "noReviews": "No reviews written yet",
+    "noReviewsSubtitle": "Be the first to write a review"
+  },
+  "company": {
+    "subsidiaries": "Subsidiaries",
+    "parentChain": "Parent Company",
+    "subsidiary": "Subsidiary"
+  }
+}

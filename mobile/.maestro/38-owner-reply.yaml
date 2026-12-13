@@ -1,0 +1,42 @@
+# Negative owner-reply guard: a logged-in NON-owner opens a business and must
+# NOT see the reply/compose control on any review or fact. The control
+# (OwnerReply, testID owner-reply-{review|fact}-{id}) only renders for a
+# VERIFIED listing owner — for everyone else the component returns null.
+# Locks the gate: a normal user can never reply as the business.
+#
+# The HAPPY path (owner posts/edits a reply) lives in flow-39 (review) and
+# flow-40 (fact), unlocked by db/_e2e_owner_reply_seed.sql seeding a verified
+# owner claim for SEED_USER on Test Kafe.
+appId: ${APP_ID}
+---
+# Log in a NON-owner. IMPORTANT: SEED_USER (e2e_trusted) is now a VERIFIED OWNER
+# of Test Kafe (the fixture above) so it WOULD see the reply control — use
+# LOWREP_USER (e2e_newbie), who holds no claim, to keep this a valid negative test.
+- runFlow:
+    file: _login.yaml
+    env:
+      USERNAME: ${LOWREP_USER}
+      PASSWORD: ${LOWREP_PASS}
+- runFlow: _open-business.yaml
+# Reviews section on-screen — a non-owner sees no reply affordance there.
+- scrollUntilVisible:
+    element:
+      id: "business-reviews-section"
+    direction: DOWN
+    visibilityPercentage: 80
+    waitToSettleTimeoutMs: 1000
+- assertVisible:
+    id: "business-reviews-section"
+- assertNotVisible:
+    id: "owner-reply-review-.*"
+# Same for the facts section (above reviews) — scroll back up and re-check.
+- scrollUntilVisible:
+    element:
+      id: "business-facts-section"
+    direction: UP
+    visibilityPercentage: 80
+    waitToSettleTimeoutMs: 1000
+- assertVisible:
+    id: "business-facts-section"
+- assertNotVisible:
+    id: "owner-reply-fact-.*"
